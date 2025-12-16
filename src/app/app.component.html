@@ -1,0 +1,39 @@
+<!-- navbar start  -->
+
+<div class="current-temperature__content-container" *ngIf="weatherData" style="text-align: center;">
+  <div class="current-temperature__value" style="color: white; margin-left: 70rem;"><b>{{weatherData.current.feelslike_c}}&deg;C {{weatherData.current.condition.text}}</b></div>
+</div>
+<nav class="navbar navbar-expand-lg fixed-top" [ngStyle]="navbg">
+  <!-- Container for nav -->
+  <div class="container-fluid">
+    
+    <a class="navbar-brand" routerLink="">HD MOVIES</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <!-- nav-item Home -->
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" routerLink="">Home</a>
+        </li>
+        <!-- nav-item Search -->
+        <li class="nav-item">
+          <a class="nav-link" routerLink="search">Search</a>
+        </li>
+        <!-- nav-item Sign in -->
+        <li class="nav-item">
+          <a class="nav-link" routerLink="login">Sign in</a>
+        </li>
+        <!-- nav-item Cart -->
+        <li class="nav-item">
+          <a class="nav-link" routerLink="crud">Wishlist</a>
+        </li>
+        
+      </ul>
+    </div>
+  </div>
+</nav>
+<!-- navbar end  -->
+
+<router-outlet></router-outlet>

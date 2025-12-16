@@ -1,0 +1,50 @@
+<!-- Heading for Form -->
+<h3 class="head">Add Movie</h3>
+<form [formGroup]="empForm" (ngSubmit)="onFormSubmit()">
+    <!-- Using Angular Material -->
+    <div mat-dialog-content class="content">
+        <!-- Row for Title -->
+        <div class="row">
+            <mat-form-field appearance="outline" color="primary">
+                <mat-label>Title</mat-label>
+                <input matInput type="text" placeholder="Ex. Movie Name" formControlName="title">
+            </mat-form-field>
+        </div>
+
+        <!-- Row for Language -->
+        <div class="row">
+            <mat-form-field appearance="outline">
+                <mat-label>Language</mat-label>
+                <input matInput type="text" placeholder="Ex. English" formControlName="language">
+            </mat-form-field>
+        </div>
+
+        <!-- Row for Type -->
+        <div class="row">
+            <mat-form-field appearance="outline">
+                <mat-label>Type</mat-label>
+                <mat-select formControlName="type">
+                    <mat-option *ngFor="let val of type" [value]="val">{{val}}
+                    </mat-option>
+                </mat-select>
+            </mat-form-field>
+        </div>
+
+        <!-- Row for Rating -->
+        <div class="row">
+            <mat-form-field appearance="outline">
+                <mat-label>Rating</mat-label>
+                <input matInput placeholder="Ex. 8" formControlName="rating">
+            </mat-form-field>
+        </div>
+
+    </div>
+
+    <!-- Buttons for cancel and save/update -->
+    <div mat-Dialog-Actions class="action">
+        <button mat-raised-button class="btn" type="button" [mat-dialog-close]="false"
+            style="width: 20rem; margin-right: 5px;">Cancel</button>
+        <button mat-raised-button class="btn" color="primary" type="submit" style="width: 20rem;">{{data ? 'Update':
+            'Save'}}</button>
+    </div>
+</form>

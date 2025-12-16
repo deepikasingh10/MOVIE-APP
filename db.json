@@ -1,0 +1,91 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "json-server",
+      "author": "typicode"
+    }
+  ],
+  "comments": [
+    {
+      "id": 1,
+      "body": "some comment",
+      "postId": 1
+    }
+  ],
+  "profile": {
+    "name": "typicode"
+  },
+  "employees": [
+    {
+      "title": "Elemental",
+      "language": "English",
+      "type": "Animation",
+      "rating": "9",
+      "id": 1
+    },
+    {
+      "title": "Equalizer",
+      "language": "English",
+      "type": "Action",
+      "rating": "8.5",
+      "id": 2
+    },
+    {
+      "title": "SpiderMan",
+      "language": "English",
+      "type": "Action",
+      "rating": "8",
+      "id": 3
+    },
+    {
+      "title": "Mario Bros",
+      "language": "Hindi",
+      "type": "Comedy",
+      "rating": "8",
+      "id": 4
+    },
+    {
+      "title": "Flash",
+      "language": "Spanish",
+      "type": "Action",
+      "rating": "7",
+      "id": 5
+    },
+    {
+      "title": "Perfect",
+      "language": "English",
+      "type": "Documentry",
+      "rating": "8",
+      "id": 6
+    },
+    {
+      "title": "War",
+      "language": "Hindi",
+      "type": "Action",
+      "rating": "8",
+      "id": 7
+    },
+    {
+      "title": "Paw",
+      "language": "English",
+      "type": "Animation",
+      "rating": "7",
+      "id": 8
+    },
+    {
+      "title": "Jersey",
+      "language": "Hindi",
+      "type": "Thrill",
+      "rating": "9",
+      "id": 9
+    },
+    {
+      "title": "Uri",
+      "language": "English",
+      "type": "Action",
+      "rating": "6",
+      "id": 10
+    }
+  ]
+}

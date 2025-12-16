@@ -1,0 +1,45 @@
+<!-- Main Container for Form -->
+<div class="login-container">
+    <div [formGroup]="loginForm" class="login-content">
+
+        <!-- Heading -->
+        <p class="intro" style="font-weight: 300;"><b>SIGN IN</b></p>
+
+        <!-- Field for Email -->
+        <mat-form-field appearance="outline">
+            <mat-label>Email</mat-label>
+            <input formControlName="username" matInput type="text">
+
+            <!-- Validations -->
+            <mat-error *ngIf="loginForm.controls['username'].hasError('required')">
+                Email is required
+            </mat-error>
+            <mat-error *ngIf="loginForm.controls['username'].hasError('email')">
+                Invalid Email
+            </mat-error>
+        </mat-form-field>
+
+        <!-- Field for Password -->
+        <mat-form-field appearance="outline">
+            <mat-label>Password</mat-label>
+            <input formControlName="password" matInput [type]="hide ? 'password' : 'text'">
+            <mat-icon (click)="hide=!hide" matSuffix>{{ hide ? 'visibility_off' : 'visibility'}}</mat-icon>
+
+            <!-- Validations -->
+            <mat-error *ngIf="loginForm.controls['password'].hasError('required')">
+                Password is required
+            </mat-error>
+            <mat-error *ngIf="loginForm.controls['password'].hasError('pattern')">
+                Invalid Password
+            </mat-error>
+        </mat-form-field>
+
+        <!-- Button for previous and next page -->
+        <div style="overflow:auto;">
+            <div style="float:right;">
+
+                <button type="button" id="nextBtn" routerLink="/">Login</button>
+            </div>
+        </div>
+    </div>
+</div>
